@@ -1,4 +1,4 @@
-``    app.factory("authInterceptor", function ($rootScope, $q, $window) {
+`fdfasdfasdfasd`    app.factory("authInterceptor", function ($rootScope, $q, $window) {
         return {
             request: function (config) {
                 config.headers = config.headers || {};
