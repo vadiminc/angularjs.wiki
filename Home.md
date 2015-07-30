@@ -1,4 +1,5 @@
 `    
+
 app.factory("authInterceptor", function ($rootScope, $q, $window) {
         return {
             request: function (config) {
